@@ -9,3 +9,8 @@ The input is a Netflix title catalog named `netflix_titles.csv`. Place your own 
 ## Running the notebook
 
 The original workflow targets a SageMaker notebook environment with an execution role and Python packages including SageMaker SDK, boto3, pandas, NumPy, scikit-learn, joblib, matplotlib, and seaborn. Review each cell before running it. Training and endpoint cells can create billable AWS resources. This portfolio copy has cleared saved outputs and has not been rerun on AWS.
+
+## Report and figures
+
+- [Project report and original notebook figures](docs/project-report.md)
+- [Netflix Movies and TV Shows catalog on Kaggle](https://www.kaggle.com/datasets/shivamb/netflix-shows)

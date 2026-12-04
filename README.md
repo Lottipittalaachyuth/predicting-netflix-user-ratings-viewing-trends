@@ -1,4 +1,4 @@
-# Predicting Netflix User Ratings & Viewing Trends
+# Netflix Catalog Analysis & Simulated Rating Prediction
 
 An academic Python and Amazon SageMaker notebook exploring the Netflix title catalog and prototyping rating prediction. The [notebook](netflix-analysis.ipynb) covers missing values, title metadata, feature encoding, XGBoost training, and exploratory questions about catalog additions, genres, and listed durations.
 
